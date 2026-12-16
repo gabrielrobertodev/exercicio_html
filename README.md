@@ -2,6 +2,8 @@
 
 Projeto desenvolvido durante meus estudos em **Análise e Desenvolvimento de Sistemas (ADS)**, com foco na criação de páginas web utilizando **HTML e CSS**.
 
+**▶️ [Ver online](https://gabrielrobertodev.github.io/exercicio_html/)**
+
 ## 📖 Sobre o projeto
 
 Este projeto apresenta uma página temática sobre o **Homem-Aranha**, explorando sua história, diferentes versões do personagem e o universo ao seu redor.

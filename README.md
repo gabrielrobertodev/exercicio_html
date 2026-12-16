@@ -6,7 +6,7 @@ Projeto desenvolvido durante meus estudos em **Análise e Desenvolvimento de Sis
 
 Este projeto apresenta uma página temática sobre o **Homem-Aranha**, explorando sua história, diferentes versões do personagem e o universo ao seu redor.
 
-A proposta foi colocar em prática conceitos de desenvolvimento web, estruturação semântica, estilização e organização de arquivos.
+A proposta foi colocar em prática conceitos de desenvolvimento web, estruturação de páginas, estilização e organização de arquivos.
 
 ## 📄 Páginas
 
@@ -21,6 +21,10 @@ O projeto é dividido em três páginas:
 - HTML5 - CSS3 INLINE
   
 
+## ▶️ Como visualizar
+
+Baixe ou clone o repositório e abra o arquivo `index.html` no navegador. A partir dele é possível navegar para as páginas de vilões e do multiverso.
+
 ## 🎯 Objetivo
 
 Praticar os fundamentos de desenvolvimento web e desenvolver um projeto utilizando HTML e CSS, aplicando conceitos aprendidos durante minha formação em ADS.
@@ -30,7 +34,6 @@ Praticar os fundamentos de desenvolvimento web e desenvolver um projeto utilizan
 Durante o desenvolvimento, pratiquei:
 
 - Estruturação de páginas com HTML5
-- HTML semântico
 - Organização de conteúdo
 - Estilização com CSS
 - Uso de imagens
